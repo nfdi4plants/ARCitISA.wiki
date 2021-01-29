@@ -1,4 +1,6 @@
-Here is a short example for the used Swate Validation Custom Xml scheme.
+# Swate Validation Xml Example
+
+Excel saves all custom generated xml inside the `<customXml>` tag. Swate will save all validation information inside of this `<customXml>` in a `<Validation>` tag. 
 
 ```xml
 <?xml version="1.0"?>
@@ -12,4 +14,47 @@ Here is a short example for the used Swate Validation Custom Xml scheme.
     </TableValidation>
   </Validation>
 </customXml>
+```
+
+# Swate Validation Xml Schema (XSD)
+
+This is the xml schema that can be used to validate `customXml` with a `<Validation>` tag.
+
+````XSD
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="customXml">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Validation">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TableValidation">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element maxOccurs="unbounded" name="ColumnValidation">
+                      <xs:complexType>
+                        <xs:attribute name="ColumnAdress" type="xs:integer" use="required" />
+                        <xs:attribute name="ColumnHeader" type="xs:string" use="required" />
+                        <xs:attribute name="Importance" type="xs:integer" use="required" />
+                        <xs:attribute name="Unit" type="xs:string" use="required" />
+                        <xs:attribute name="ValidationFormat" type="xs:string" use="required" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="DateTime" type="xs:string" use="required" />
+                  <xs:attribute name="SwateVersion" type="xs:string" use="required" />
+                  <xs:attribute name="TableName" type="xs:string" use="required" />
+                  <xs:attribute name="Userlist" type="xs:string" use="required" />
+                  <xs:attribute name="WorksheetName" type="xs:string" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="SwateVersion" type="xs:string" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
 ```
