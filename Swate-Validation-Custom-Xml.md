@@ -20,6 +20,8 @@ Excel saves all custom generated xml inside the `<customXml>` tag. Swate will sa
 
 This is the xml schema that can be used to validate `customXml` with a `<Validation>` tag.
 
+**Attention!** As of Swate Version 0.2.1 We only have the `<Validation>` xml tag in `<customXml>`. Should we decide to add more tags on the same level as `<Validation>` we might need to change this xml schema to only describe the `<Validation>` tag itself.
+
 ````XSD
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
