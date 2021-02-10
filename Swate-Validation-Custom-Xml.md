@@ -30,11 +30,11 @@ This is the xml schema that can be used to [validate](https://www.freeformatter.
                 <xs:complexType>
                   <xs:simpleContent>
                     <xs:extension base="xs:string">
-                      <xs:attribute type="xs:byte" name="ColumnAdress" use="optional"/>
-                      <xs:attribute type="xs:string" name="ColumnHeader" use="optional"/>
-                      <xs:attribute type="xs:byte" name="Importance" use="optional"/>
-                      <xs:attribute type="xs:string" name="Unit" use="optional"/>
-                      <xs:attribute type="xs:string" name="ValidationFormat" use="optional"/>
+                      <xs:attribute type="xs:integer" name="ColumnAdress" use="required"/>
+                      <xs:attribute type="xs:string" name="ColumnHeader" use="required"/>
+                      <xs:attribute type="xs:integer" name="Importance" use="required"/>
+                      <xs:attribute type="xs:string" name="Unit" use="required"/>
+                      <xs:attribute type="xs:string" name="ValidationFormat" use="required"/>
                     </xs:extension>
                   </xs:simpleContent>
                 </xs:complexType>
