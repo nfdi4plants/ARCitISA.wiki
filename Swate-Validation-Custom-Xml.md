@@ -1,6 +1,6 @@
 1. [Xml Example](#Swate-Validation-Xml-Example)
-2. [Xml Schema (XSD)]()
-3. [Version History]()
+2. [Xml Schema (XSD)](#swate-validation-xml-schema-xsd)
+3. [Version History](#Version-History)
 
 Excel saves all custom generated xml inside the `<customXml>` tag. Swate will save all validation information inside of this `<customXml>` in a `<Validation>` tag. 
 
