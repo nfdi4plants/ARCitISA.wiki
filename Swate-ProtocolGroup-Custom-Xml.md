@@ -10,12 +10,12 @@ Each `<SwateTable>` tag CAN contain the following protocol group xml.
 
 ```xml
 <ProtocolGroup SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
-  <Protocol Id="peptide_digestion_2" ProtocolVersion="1.0.0" SwateVersion="0.4.0">
+  <Protocol Id="peptide_digestion_2" ProtocolVersion="1.0.0" SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
     <SpannedBuildingBlock Name="Parameter [Peptidase]" TermAccession="NCIT:C16965"/>
     <SpannedBuildingBlock Name="Parameter [temperature]" TermAccession="NCRO:0000029"/>
     <SpannedBuildingBlock Name="Parameter [time]" TermAccession="EFO:0000721"/>
   </Protocol>
-  <Protocol Id="TestTemplate" ProtocolVersion="1.0.0" SwateVersion="0.4.0">
+  <Protocol Id="TestTemplate" ProtocolVersion="1.0.0" SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
     <SpannedBuildingBlock Name="Parameter [instrument model] (#2)" TermAccession="MS:1000031"/>
     <SpannedBuildingBlock Name="Parameter [day light exposure] (#2)" TermAccession="PECO:0007163"/>
     <SpannedBuildingBlock Name="Parameter [temperature unit] (#2)" TermAccession="UO:0000005"/>
@@ -49,6 +49,8 @@ This is the xml schema that can be used to [validate](https://www.freeformatter.
             <xs:attribute type="xs:string" name="Id" use="required"/>
             <xs:attribute type="xs:string" name="ProtocolVersion" use="required"/>
             <xs:attribute type="xs:string" name="SwateVersion" use="required"/>
+            <xs:attribute type="xs:string" name="TableName" use="required"/>
+            <xs:attribute type="xs:string" name="WorksheetName" use="required"/>
           </xs:complexType>
         </xs:element>
       </xs:sequence>
