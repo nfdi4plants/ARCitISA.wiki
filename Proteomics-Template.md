@@ -4,4 +4,4 @@
 
 # Data procession
 
-Author: Oliver Maus
+Author: [Oliver Maus](https://github.com/omaus)
