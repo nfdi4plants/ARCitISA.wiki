@@ -25,12 +25,12 @@ The customXml file in the .xlsx folder always has the root element `<customXml>`
 <customXml>
   <SwateTable Table="annotationTable" Worksheet="Sheet1">
     <ProtocolGroup SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
-      <Protocol Id="peptide_digestion_2" ProtocolVersion="1.0.0" SwateVersion="0.4.0">
+      <Protocol Id="peptide_digestion_2" ProtocolVersion="1.0.0" SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
         <SpannedBuildingBlock Name="Parameter [Peptidase]" TermAccession="NCIT:C16965"/>
         <SpannedBuildingBlock Name="Parameter [temperature]" TermAccession="NCRO:0000029"/>
         <SpannedBuildingBlock Name="Parameter [time]" TermAccession="EFO:0000721"/>
       </Protocol>
-      <Protocol Id="TestTemplate" ProtocolVersion="1.0.0" SwateVersion="0.4.0">
+      <Protocol Id="TestTemplate" ProtocolVersion="1.0.0" SwateVersion="0.4.0" TableName="annotationTable" WorksheetName="Sheet1">
         <SpannedBuildingBlock Name="Parameter [instrument model] (#2)" TermAccession="MS:1000031"/>
         <SpannedBuildingBlock Name="Parameter [day light exposure] (#2)" TermAccession="PECO:0007163"/>
         <SpannedBuildingBlock Name="Parameter [temperature unit] (#2)" TermAccession="UO:0000005"/>
