@@ -1,0 +1,4 @@
+# Adding a Checklist to your table
+
+You can add a Checklist to your excel workbook. Click on the 'Validation' button and click on 'Add checklist to workbook'. Swate adds a checklist file to the workbook that can be read and evaluated afterwards. If you want to add content types or the importance of your headers, click on the header, here examplarily: 'Characteristics [leaf size]', and select the content type by clicking on a respective type, and choose the importance via clicking on the respective number of stars. Click on 'Update table representation' to write the changes into the checklist file.  
+![06 Adding A Checklist To Your Table 1](06_AddingAChecklistToYourTable_1.png)

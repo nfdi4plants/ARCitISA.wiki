@@ -1,4 +1,12 @@
 * [Home](https://github.com/nfdi4plants/Swate/wiki/Home)
+* [Swate Tutorial](insertURL)
+  * [Installing Swate](https://github.com/nfdi4plants/Swate#installuse)
+  * [Starting Swate](insertURL)
+  * [Creating Annotation tables](insertURL)
+  * [Adding Building Blocks](insertURL)
+  * [Filling cells with ontology terms](insertURL)
+  * [Using the File Picker](insertURL)
+  * [Adding a Checklist to your table](insertURL)
 * User Information
     * [Insert Via Protocol.json](https://github.com/nfdi4plants/Swate/wiki/Insert-via-Process.json)
 * Developer Information
