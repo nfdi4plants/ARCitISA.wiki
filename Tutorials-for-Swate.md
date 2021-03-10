@@ -1,5 +1,3 @@
-# Tutorials for Swate
-
 1. [Installing Swate](https://github.com/nfdi4plants/Swate#installuse)
 1. [Starting Swate](insertURL)
 2. [Creating Annotation tables](insertURL)
