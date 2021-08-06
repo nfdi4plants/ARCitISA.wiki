@@ -3,6 +3,7 @@
   * [Installing Swate](https://github.com/nfdi4plants/Swate#installuse)
   * [Starting Swate](https://github.com/nfdi4plants/Swate/wiki/Starting-Swate)
   * [Creating Annotation tables](https://github.com/nfdi4plants/Swate/wiki/Creating-Annotation-tables)
+  * [Using protocol templates](https://github.com/nfdi4plants/Swate/wiki/Using-protocol-templates)
   * [Adding Building Blocks](https://github.com/nfdi4plants/Swate/wiki/Adding-Building-Blocks)
   * [Filling cells with ontology terms](https://github.com/nfdi4plants/Swate/wiki/Filling-cells-with-ontology-terms)
   * [Using the File Picker](https://github.com/nfdi4plants/Swate/wiki/Using-the-File-Picker)
