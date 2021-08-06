@@ -2,7 +2,7 @@
 
 ## How to use
 
-A good starting point for your annotation is using a predefined template. You can find them under the "Protocol Insert" tab. Here click on the "Browse protocol template database to explore all currently available templates.
+A good starting point for your annotation is using a predefined template. You can find them under the "Protocol Insert" tab. Here, click on the "Browse protocol template database" to explore all currently available templates.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/39732517/128495178-cc14690a-fc8a-4a3c-b591-365176ea2b00.png" data-canonical-src="https://user-images.githubusercontent.com/39732517/128495178-cc14690a-fc8a-4a3c-b591-365176ea2b00.png" width="450" height="328"  />
