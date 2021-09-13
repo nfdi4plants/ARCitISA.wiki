@@ -11,6 +11,6 @@
 * User Information
     * [Insert Via Protocol.json](https://github.com/nfdi4plants/Swate/wiki/Insert-via-Process.json)
 * Developer Information
-    * [Swate ProtocolGroup Xml](https://github.com/nfdi4plants/Swate/wiki/Swate-ProtocolGroup-Custom-Xml)
     * [Swate Custom Xml](https://github.com/nfdi4plants/Swate/wiki/Custom-Xml-File)
+    * [Swate Protocol Xml](https://github.com/nfdi4plants/Swate/wiki/Swate-ProtocolGroup-Custom-Xml)
     * [Swate Validation Xml](https://github.com/nfdi4plants/Swate/wiki/Swate-Validation-Custom-Xml)
