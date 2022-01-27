@@ -1,3 +1,7 @@
+
+- Each `Building Block` consists of three columns. One visible and two hidden by default. The exception to this rule are input and output columns/`Building Blocks`.
+    -  `Building Block` types:
+
 Use 'Manage Building Block' to add columns with specific headers. Example: You want to add a column regarding the size of the leaves of your sample. Click on the annotation type ('Parameter' in default) to choose between the different types in a dropdown-menu.  
 ![03_AddingBuildingBlocks_1](https://user-images.githubusercontent.com/47781170/110664208-808aff00-81c7-11eb-9278-48ea9a58203e.png)
 
