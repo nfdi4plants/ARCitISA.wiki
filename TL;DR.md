@@ -19,7 +19,7 @@ Examples:
 ### Annotation Workflow
 
 <figure style="margin-top: 2rem; margin-bottom: 2rem">
-    <img src="images/UserDocs/Swate-Overlay-Exp.jpg?v27.01.202">
+    <img src="images/UserDocs/Swate-Overlay-Exp.jpg?v27.01.202" height="100px">
     <figcaption><i>This image displays major areas of the Swate user interface, which will be referenced below.</i></figcaption>
 </figure>
 
