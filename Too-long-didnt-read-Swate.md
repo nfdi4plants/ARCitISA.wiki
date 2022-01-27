@@ -1,8 +1,8 @@
-<!-- <style>
-    img {
+<style>
+    figure {
         margin: 2rem 0rem
     }
-</style> -->
+</style>
 
 # TL;DR
 > Swate is a FAIR workflow annotation Microsoft Excel add-in. 
