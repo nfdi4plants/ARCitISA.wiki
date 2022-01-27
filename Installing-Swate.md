@@ -28,25 +28,26 @@ If you want to use Swate in your Excel desktop application, you can use the opti
 - Double click the `install.cmd`. You will be asked to give administrative permissions and in the end to allow changes to the registry. Allow both and you are good to go!
 - Open Excel, go to `Insert` ➞ `My Add-ins` ➞ `Shared Folder`. There you should see both `Swate` and `Swate.Experts`.
 
-<details>
-    <summary>Alternative | Using the previous Swate installer</summary>
-    
-    [Swate installer](https://github.com/omaus/Swate_Install#swate-installer)
-  
+<details><summary>Alternative | Using the previous Swate installer</summary>
+<p>
+
+[Swate installer](https://github.com/omaus/Swate_Install#swate-installer)
+
+</p>
 </details>
 
-<details>
-    <summary>Alternative | Using the release archive</summary>
+<details><summary>Alternative | Using the release archive</summary>
+<p>
     
-    Using the release archive
-    
-    - Install [node.js LTS](https://nodejs.org/en/) (needed for office addin related tooling)
-    - Download the [latest test release archive](https://github.com/nfdi4plants/Swate/releases) and extract it
-    - Execute the test.cmd (windows, as administrator) or test.sh (macOS, you will need to make it executable via chmod 
-    a+x) script.
+Using the release archive
+
+- Install [node.js LTS](https://nodejs.org/en/) (needed for office addin related tooling)
+- Download the [latest test release archive](https://github.com/nfdi4plants/Swate/releases) and extract it
+- Execute the test.cmd (windows, as administrator) or test.sh (macOS, you will need to make it executable via chmod 
+a+x) script.
   
+</p>
 </details>
-<br>
 
 ## Using a shared folder as system admin
 
