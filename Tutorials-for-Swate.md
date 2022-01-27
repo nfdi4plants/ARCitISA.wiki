@@ -1,5 +1,4 @@
 1. [Installing Swate](https://github.com/nfdi4plants/Swate/wiki/installing-Swate)
-2. [Starting Swate](https://github.com/nfdi4plants/Swate/wiki/Starting-Swate)
 3. [Creating Annotation tables](https://github.com/nfdi4plants/Swate/wiki/Creating-Annotation-tables)
 4. [Using protocol templates](https://github.com/nfdi4plants/Swate/wiki/Using-protocol-templates)
 5. [Adding Building Blocks](https://github.com/nfdi4plants/Swate/wiki/Adding-Building-Blocks)
