@@ -1,6 +1,4 @@
-# TL;DR
-
-> Swate is a FAIR workflow annotation Microsoft Excel add-in. 
+Swate is a FAIR workflow annotation Microsoft Excel add-in. 
 
 ## Requirements
 
