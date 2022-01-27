@@ -1,21 +1,16 @@
-<style>
-    figure {
-        margin: 2rem 0rem
-    }
-</style>
-
 # TL;DR
+
 > Swate is a FAIR workflow annotation Microsoft Excel add-in. 
 
 ## Requirements
 
-1. Existing Micrsoft Account with Excel 2019 or newer **OR** a free Microsoft account to use Excel online.
+1. Existing Microsoft Account with Excel 2019 or newer **OR** a free Microsoft account to use Excel online.
 
 ## Installation
 
 Follow the [Quickstart](https://github.com/nfdi4plants/Swate/wiki/installing-Swate#quickstart) guide (~2min).
 
-## Usage
+## Usage (~10min)
 
 Swate uses an Excel table as main tool to annotate workflows. Each table represent one process from input to output.
 
@@ -25,7 +20,7 @@ Examples:
 
 ### Annotation Workflow
 
-<figure>
+<figure style="margin: 2rem 0rem">
     <img src="images/UserDocs/Swate-Overlay-Exp.jpg?v27.01.202">
     <figcaption><i>This image displays major areas of the Swate user interface, which will be referenced below.</i></figcaption>
 </figure>
