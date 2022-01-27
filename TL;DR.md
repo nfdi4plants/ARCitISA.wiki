@@ -42,7 +42,7 @@ Examples:
     - You can see that your instrument model of choice was added with id and source `Ontology` in the reference (hidden) columns.
 10. Click the `Update Ontology Terms` quick access buttons.
     - This updates all reference columns according to the main column. In this case the reference columns for `Parameter [sample volume]` are updated with the id and source ontology of the `microliter` unit.
-10.5 At this point. Your table should look similiar to this:
+    - At this point. Your table should look similiar to this:
 
 | Source Name 	| Parameter [instrument model] 	| Term Source REF (MS:1000031) 	| Term Accession Number (MS:1000031)        	| Parameter [sample volume] 	| Unit       	| Term Source REF (MS:1000005) 	| Term Accession Number (MS:1000005)        	| Sample Name 	|
 |-------------	|------------------------------	|------------------------------	|-------------------------------------------	|---------------------------	|------------	|------------------------------	|-------------------------------------------	|-------------	|
