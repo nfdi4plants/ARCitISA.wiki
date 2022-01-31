@@ -1,3 +1,6 @@
+1. [Usage](#Creating-an-Annotation-Table)
+2. [Definition](#Definition)
+
 ## Creating an Annotation Table
 
 - Use the `create annotation table` button in the yellow pop-up box.
@@ -9,7 +12,7 @@
 <img src="images/UserDocs/Swate-CreateAnnotationTable-Exp.jpg?v28.01.202" height="300">
 </p>
 
-## What defines an Annotation Table?
+## Definition
 
 Swate handles any Excel table, with a name starting with `annotationTable`, as an Swate annotation table. Currently, we use a small random name generator to extend that name to keep it unique. So you might find some funny names such as `annotationTableSpicyWalrus61` or `annotationTableQuickMoth47`.
 

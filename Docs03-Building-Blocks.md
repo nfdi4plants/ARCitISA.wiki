@@ -1,5 +1,6 @@
 Building Blocks are necessary to sustain ontology information in an [Annotation table](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table) and they are designed to follow the core idea behind the [ISA-Tab](https://isa-specs.readthedocs.io/en/latest/isatab.html) format, altough simplified.
 
+1. [Usage](#Usage)
 2. [Building Block Types](#building-block-types)
     1. [Input Building Block/ Source Name](#input-building-blocksource-name)
     2. [Descriptive Building Blocks](#Descriptive-Building-Blocks)
@@ -10,7 +11,7 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
         1. [Sample Name](#Sample-Name)
         2. [Data File Name](#Data-File-Name)
 
-#
+# Usage
 
 # Building Block Types
 
