@@ -1,7 +1,7 @@
 Building Blocks are necessary to sustain ontology information in an [Annotation table](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table) and they are designed to follow the core idea behind the [ISA-Tab](https://isa-specs.readthedocs.io/en/latest/isatab.html) format, altough simplified.
 
-2. [Building Block Types](#Building-Block-Types)
-    1. [Input Building Block/ Source Name](#Input-Building-Block-Source-Name)
+2. [Building Block Types](#building-block-types)
+    1. [Input Building Block/ Source Name](#input-building-blocksource-name)
     2. [Descriptive Building Blocks](#Descriptive-Building-Blocks)
         1. [Parameter](#Parameter)
         2. [Factor](#Factor)
@@ -252,9 +252,9 @@ In a study measuring the influence of different quantities of fertilizer on plan
 
 **General Definition:** Each `Annotation Table` **MUST** contain exactly one output column.
 
-**Expected Values:** as in [Source Name](#Source-Name).
+**Expected Values:** as in [Source Name](#input-building-blocksource-name).
 
-**Examples:** as in [Source Name](#Source-Name).
+**Examples:** as in [Source Name](#input-building-blocksource-name).
 
 ### Sample Name
 

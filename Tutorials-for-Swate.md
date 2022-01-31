@@ -1,7 +1,7 @@
 1. [Installing Swate](https://github.com/nfdi4plants/Swate/wiki/installing-Swate)
 3. [Creating Annotation tables](https://github.com/nfdi4plants/Swate/wiki/Creating-Annotation-tables)
 4. [Using protocol templates](https://github.com/nfdi4plants/Swate/wiki/Using-protocol-templates)
-5. [Adding Building Blocks](https://github.com/nfdi4plants/Swate/wiki/Adding-Building-Blocks)
+5. [Building Blocks](https://github.com/nfdi4plants/Swate/wiki/Adding-Building-Blocks)
 6. [Filling cells with ontology terms](https://github.com/nfdi4plants/Swate/wiki/Filling-cells-with-ontology-terms)
 7. [Using the File Picker](https://github.com/nfdi4plants/Swate/wiki/Using-the-File-Picker)
 8. [Adding a Checklist to your table](https://github.com/nfdi4plants/Swate/wiki/Adding-a-Checklist-to-your-table)
