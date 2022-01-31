@@ -1,17 +1,27 @@
 Building Blocks are necessary to sustain ontology information in an [Annotation table](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table) and they are designed to follow the core idea behind the [ISA-Tab](https://isa-specs.readthedocs.io/en/latest/isatab.html) format, altough simplified.
 
 1. [Usage](#Usage)
+    1. [Adding a Building Block](#adding-a-building-block)
+    2. [Adding/Changing Unit of existing Building Block](#addingchanging-unit-of-existing-building-block)
 2. [Building Block Types](#building-block-types)
     1. [Input Building Block/ Source Name](#input-building-blocksource-name)
-    2. [Descriptive Building Blocks](#Descriptive-Building-Blocks)
-        1. [Parameter](#Parameter)
-        2. [Factor](#Factor)
-        3. [Characteristic](#Characteristic)
-    3. [Output Building Blocks](#Output-Building-Blocks)
-        1. [Sample Name](#Sample-Name)
-        2. [Data File Name](#Data-File-Name)
+    2. [Descriptive Building Blocks](#descriptive-building-blocks)
+        1. [Parameter](#parameter)
+        2. [Factor](#factor)
+        3. [Characteristic](#characteristic)
+    3. [Output Building Blocks](#output-building-blocks)
+        1. [Sample Name](#sample-name)
+        2. [Data File Name](#data-file-name)
 
 # Usage
+
+## Adding a Building Block
+
+1. Navigate to the `Building Blocks` tab in the <a href="https://github.com/nfdi4plants/Swate/wiki/images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>.
+
+## Adding/Changing Unit of existing Building Block
+
+<br>
 
 # Building Block Types
 
