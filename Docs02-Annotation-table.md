@@ -1,5 +1,3 @@
-# Usage
-
 ## Creating an Annotation Table
 
 - Use the `create annotation table` button in the yellow pop-up box.
@@ -7,8 +5,11 @@
 - Click on the <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a> `Add Annotation Table` 
     - 👀 You can hold <kbd>Ctrl</kbd> and click on `Add Annotation Table` to automatically transfer all **output** values from any existing annotation table in the worksheet **before the active one** into the to be created annotation table.
 
+<p align="center">
 <img src="images/UserDocs/Swate-CreateAnnotationTable-Exp.jpg?v28.01.202" height="300">
+</p>
 
 ## What defines an Annotation Table?
 
 Swate handles any Excel table, with a name starting with `annotationTable`, as an Swate annotation table. Currently, we use a small random name generator to extend that name to keep it unique. So you might find some funny names such as `annotationTableSpicyWalrus61` or `annotationTableQuickMoth47`.
+
