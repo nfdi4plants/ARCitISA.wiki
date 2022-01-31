@@ -15,9 +15,40 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 
 # Usage
 
+1. Navigate to the `Building Blocks` tab in the <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>.
+2. This page shows two functions, one to add new building blocks and one to update existing building blocks with a unit.
+
 ## Adding a Building Block
 
-1. Navigate to the `Building Blocks` tab in the <a href="https://github.com/nfdi4plants/Swate/wiki/images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>.
+<p align="center">
+<img src="images/UserDocs/Swate-AddBuildingBlock-Exp.jpg?v31.01.22" height="300">
+</p>
+
+3. Choose the type of building block you want to add (A). For more information on building block types, click [here](#building-block-types).
+4. If you chose a [descriptive building block](#descriptive-building-blocks) type, use searchfield (B) to [search for a Ontology Term](https://github.com/nfdi4plants/Swate/wiki/docs04-Ontology-Term-Search). This term together with your building block type describes your workflow.
+    - Example 1: `Parameter [instrument model]` will describe any mass spectrometry instrument model used in your workflow ([source](http://www.ontobee.org/ontology/MS?iri=http://purl.obolibrary.org/obo/MS_1000031)).
+    - <details><summary>Example 1 | Table</summary>
+        <p>
+
+        | Parameter [instrument model] 	| Term Source REF (MS:1000031) 	| Term Accession Number (MS:1000031) 	|
+        |------------------------------	|------------------------------	|------------------------------------	|
+
+        </p>
+        </details>
+    - Example 2 with unit: If you want to add a building block with a unit, check box (C) and use searchfield (D) to look for a fitting unit term. `Factor [temperature]` and `degree Celsius` as unit.
+    - <details><summary>Example 2 with unit | Table</summary>
+        <p>
+
+        | Factor [temperature] 	| Unit 	| Term Source REF (PATO:0000146) 	| Term Accession Number (PATO:0000146) 	|
+        |----------------------	|------	|--------------------------------	|--------------------------------------	|
+
+        </p>
+        </details>
+5. Click 'Add building block' to insert the building block in an existing [`Annotation Table`](https://github.com/nfdi4plants/Swate/wiki/docs02-Annotation-Table). To the right of any currently selected column of the table. 
+    - 👀 Swate will automatically skip any, by default, hidden columns.
+6. Any input or output building block will only add a <u>single</u> column, any descriptive building block will add <u>three</u> columns or <u>four</u> column if it is created with a unit.
+
+<br>
 
 ## Adding/Changing Unit of existing Building Block
 

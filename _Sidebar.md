@@ -1,10 +1,10 @@
 * [Home](https://github.com/nfdi4plants/Swate/wiki/Home)
 * [Swate Tutorial](https://github.com/nfdi4plants/Swate/wiki/Tutorials-for-Swate)
   * [Installing Swate](https://github.com/nfdi4plants/Swate/wiki/docs01-installing-Swate)
-  * [Creating annotation tables](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table)
+  * [Annotation tables](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table)
   * [Building blocks](https://github.com/nfdi4plants/Swate/wiki/Docs03-Building-Blocks)
   * [Using protocol templates](https://github.com/nfdi4plants/Swate/wiki/Using-protocol-templates)
-  * [Filling cells with ontology terms](https://github.com/nfdi4plants/Swate/wiki/docs04-ontology-term-search)
+  * [Filling cells with ontology terms](https://github.com/nfdi4plants/Swate/wiki/docs04-Ontology-Term-Search)
   * [Using the file picker](https://github.com/nfdi4plants/Swate/wiki/Using-the-File-Picker)
   * [Adding a Checklist to your table](https://github.com/nfdi4plants/Swate/wiki/Adding-a-Checklist-to-your-table)
 * User Information
