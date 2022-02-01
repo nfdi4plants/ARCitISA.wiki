@@ -26,8 +26,8 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 <img src="images/UserDocs/Swate-AddBuildingBlock-Exp.jpg?v31.01.22" height="300">
 </p>
 
-3. Choose the type of building block you want to add (A). For more information on building block types, click [here](#building-block-types).
-4. If you chose a [descriptive building block](#descriptive-building-blocks) type, use searchfield (B) to [search for a Ontology Term](https://github.com/nfdi4plants/Swate/wiki/docs04-Ontology-Term-Search). This term together with your building block type describes your workflow.
+1. Choose the type of building block you want to add (A). For more information on building block types, click [here](#building-block-types).
+2. If you chose a [descriptive building block](#descriptive-building-blocks) type, use searchfield (B) to [search for a Ontology Term](https://github.com/nfdi4plants/Swate/wiki/docs04-Ontology-Term-Search). This term together with your building block type describes your workflow.
     - Example 1: `Parameter [instrument model]` will describe any mass spectrometry instrument model used in your workflow ([source](http://www.ontobee.org/ontology/MS?iri=http://purl.obolibrary.org/obo/MS_1000031)).
     - <details><summary>Example 1 | Table</summary>
         <p>
@@ -48,9 +48,9 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
         </details>
     - If you cannot find a fitting term, you can use the `Advanced Term Search` for both searchfield (B) and (D) with the blue links above the `Add building block`-button.
     - If you still cannot find a fitting term, you can write an issue to request a Term [here](https://github.com/nfdi4plants/nfdi4plants_ontology/issues/new/choose) **OR** use free text input.
-5. Click 'Add building block' to insert the building block in an existing [`Annotation Table`](https://github.com/nfdi4plants/Swate/wiki/docs02-Annotation-Table). To the right of any currently selected column of the table. 
-    - 👀 Swate will automatically skip any columns, hidden by default.
-6. Any input or output building block will only add a <u>single</u> column, any descriptive building block will add <u>three</u> columns or <u>four</u> column if it is created with a unit. Only the main column column will be visible by default, all other reference columns will be hidden.
+3. Click ``Add building block`` to insert the building block in an existing [Annotation Table](https://github.com/nfdi4plants/Swate/wiki/docs02-Annotation-Table). The enw building block will be added to the right of any currently selected column of the table. 
+    - 👀 Swate will automatically skip any reference columns.
+4. Any input or output building block will only add a <u>single</u> column, any descriptive building block will add <u>three</u> columns or <u>four</u> column if it is created with a unit. Only the main column column will be visible by default, all other reference columns will be hidden.
     - 👀 You can hold <kbd>Ctrl</kbd> and click the `Autoformat Table` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a> to adjust column widths and unhide all hidden columns.   
 
 <br>
@@ -61,11 +61,11 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 <img src="images/UserDocs/Swate-UpdateUnit-Exp.jpg?v01.02.22" height="200">
 </p>
 
-3. Choose the building block for which you want to change the unit.
-4. Select any number of rows of that building block's main column.
-5. Use the searchfield to search for the wanted unit and click on the unit in the dropdown to select it.
-6. Click `Update unit for cells` to update the unit **only** for the selected rows.
-7. Update your tables unit references by clicking the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>. 
+1. Choose the building block for which you want to change the unit.
+2. Select any number of rows of that building block's main column.
+3. Use the searchfield to search for the wanted unit and click on the unit in the dropdown to select it.
+4. Click `Update unit for cells` to update the unit **only** for the selected rows.
+5. Update your tables unit references by clicking the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>. 
 
 ### Update Unit Example
 
@@ -136,6 +136,7 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
         </p>
         </details>
     - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
+        - 👀 Swate bases it's unit reference only on the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22) of the related cells. You can change this by hand in the following format: `0,00 "unit term name"`. 
 6. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
     - <details><summary>Expanded Table</summary>
         <p>
@@ -153,7 +154,6 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 
         </p>
         </details>
-    - 👀 Swate bases it's unit reference only on the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22) of the related cells. You can change this by hand in the following format: `0,00 "unit term name"`. 
     - Thats it! 🎉 The units in this abstract example are updated!
 
 ### Add Unit Example
@@ -203,7 +203,7 @@ This workflow is especially important when working with [templates](https://gith
     - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
 3. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
 <br>
-    - <details><summary>Expanded Table </summary>
+    -   <details><summary>Expanded Table </summary>
         <p>
 
         | Characteristics [Plant age] 	| Unit 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033)  	|
