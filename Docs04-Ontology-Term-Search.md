@@ -5,7 +5,8 @@ Ontologies are controlled vocabularies of Terms. Most of these Terms feature a n
 1. [General](#General)
 2. [Term Insert](#Term-Insert)
 3. [Relationship-Directed Search](#relationship-directed-search)
-4. [Theorie](#Theorie)
+    1. [Theory](#Relationship-Directed-Search-Theory)
+    2. [Usage](#Relationship-Directed-Search-Usage)
 
 <br>
 
@@ -51,6 +52,26 @@ You can find this function on the `Terms` tab in the <a href="images/UserDocs/Sw
 
 # Relationship-Directed Search
 
+## Relationship-Directed Search Theory
+
+Ontology terms contain different types of relationships between each other. For example `is_a`, `part_of`, `xref` relationships. Swate and the SwateDB utilize these relationships to provide the user with a predefined set of terms as most likely search requests. 
+
+Let's look at this with an example:
+
+| Source Name | Parameter [instrument model] | Term Source REF (MS:1000031) | Term Accession Number (MS:1000031) | Sample Name |
+|-------------|------------------------------|------------------------------|------------------------------------|-------------|
+|             |                              |                              |                                    |             |
+
+If a user wants to fill in `Parameter [instrument model]` then they are most likely looking for the instrument model used in their experimental workflow. Here for example the instrument model series and the exact instrument models are connected to `instrument model (MS:1000031)` via [``is_a`` relationships](images/UserDocs/Swate-RelationshipGraph-Exp.jpg). 
+
 <br>
 
-# Theorie
+## Relationship-Directed Search Usage
+
+1. Choose any [descriptive building block](https://github.com/nfdi4plants/Swate/wiki/Docs03-Building-Blocks#descriptive-building-blocks) (Parameter, Characteristic, Factor) and select any number of rows in the main column.
+2. Click in the ontology term search field under the `Terms` tab in the <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>.
+    - This will create an additional field in front of the search field with the column header term inside.
+    - For the example table under [theory](#Relationship-Directed-Search-Theory) one would click in any row below `Parameter [instrument model]` and then after clicking into the searchfield, one should see `instrument model`. In this case we call `instrument model` the **<u>parent term</u>** and all related terms **<u>child terms</u>**.
+3. While the slider next to `Use related term directed search` is turned on, you will now **ONLY** search through related terms.
+    - 👀 You can also explore all available child terms, by <kbd>double clicking</kbd> into the empty search field. 
+4. You can turn this feature off with the slider next to `Use related term directed search`.
