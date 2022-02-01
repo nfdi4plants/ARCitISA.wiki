@@ -12,7 +12,7 @@ If you want to jump right into Swate and start testing the environment and featu
 2. Unzip (`Right click` → `Extract All..`)
 3. Navigate to the web version of [Excel](https://office.live.com/start/excel.aspx) and log in. Starting this up for the first time might take a minute.
 4. Click `Insert` → `Office Add-ins`/`Add-ins` → `Upload My Add-in` and upload the `core_manifest.xml` from `swate-b-quickstart.zip`. 
-5. Go to `Data` and you should see the Swate Core add-in. If not you might need to click on the three dots on the right side to expand your avaiable options.
+5. Go to `Data` and you should see the Swate Core add-in. If not you might need to click on the three dots on the right side to expand your available options.
 6. Done! 🎉
 
 
