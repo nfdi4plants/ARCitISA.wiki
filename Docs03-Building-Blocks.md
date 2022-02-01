@@ -158,7 +158,64 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 
 ### Add Unit Example
 
-This workflow is especially important when working with templates
+This workflow is especially important when working with [templates](https://github.com/nfdi4plants/Swate/wiki/Docs05-Templates), as these will often have columns which are intended to have a unit which is not set for you by the creators. For example a building block `Characteristics [Plant age]` without a unit. Let's assume you want to use such a template.
+
+| Characteristics [Plant age] 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033) 	|
+|-----------------------------	|------------------------------------	|------------------------------------------	|
+|                             	|                                    	|                                          	|
+
+1. Select any number of rows of the `Characteristics [Plant age]` building block to mark it for the next steps.
+2. Search for the unit, which fits your experiment, in this case i will use: `day (UO:0000033)`. Select the unit term and click `Update unit for cells`.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Characteristics [Plant age] 	| Unit 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033) 	|
+        |-----------------------------	|------	|------------------------------------	|------------------------------------------	|
+        |                             	|      	|                                    	|                                          	|
+
+        </p>
+        </details>
+    - If you already had values in the main column they will be updated automatically.
+        - <details><summary>Expanded Table | Before</summary>
+            <p>
+
+            | Characteristics [Plant age] 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033) 	|
+            |-----------------------------	|------------------------------------	|------------------------------------------	|
+            | 10                          	|                                    	|                                          	|
+            | 10                          	|                                    	|                                          	|
+            | 10                          	|                                    	|                                          	|
+            | 10                          	|                                    	|                                          	|
+
+            </p>
+            </details>
+        - <details><summary>Expanded Table | After</summary>
+            <p>
+
+            | Characteristics [Plant age] 	| Unit 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033) 	|
+            |-----------------------------	|------	|------------------------------------	|------------------------------------------	|
+            | 10,00 day                   	|      	|                                    	|                                          	|
+            | 10,00 day                 	|      	|                                    	|                                          	|
+            | 10,00 day                   	|      	|                                    	|                                          	|
+            | 10,00 day                 	|      	|                                    	|                                          	|
+
+            </p>
+            </details>
+    - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
+3. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
+<br>
+    - <details><summary>Expanded Table </summary>
+        <p>
+
+        | Characteristics [Plant age] 	| Unit 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033)  	|
+        |-----------------------------	|------	|------------------------------------	|-------------------------------------------	|
+        | 10,00 day                   	| day  	| UO                                 	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00   day                 	| day  	| UO                                 	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00 day                   	| day  	| UO                                 	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00   day                 	| day  	| UO                                 	| http://purl.obolibrary.org/obo/UO_0000033 	|
+
+        </p>
+        </details>
+    - Done! 🎉
 
 <br>
 
