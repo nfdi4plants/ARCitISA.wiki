@@ -1,26 +1,56 @@
-Use 'Manage Terms' to fill out cells of a column with respective terms. Here we select the mass spectrometry instrument for our samples: a TruTOF in this example. You type in parts of the term you search for and the search function gives you results that fit to your request. It is best to use term related search, especially if necessary. You can choose to insert the term into the selected cells or copy it to the clipboard.  
+Altough i will mostly talk about the Ontology term search on this page, it will also feature useful information about term search related to the `Building Blocks` page. Such general applicable information will be listed under [General](#General).
 
-![04_FillingCellsWithOntologyTerms_1](https://user-images.githubusercontent.com/47781170/110664261-87b20d00-81c7-11eb-8569-bdb8e430f2b2.png)
+Ontologies are controlled vocabularies of Terms. Most of these Terms feature a name, a unique identifier and a description. We use these Ontology Terms for workflow description to utilize the benefits of a unified language in terms of machine-readability and reproducibility, following [FAIR principles](https://www.go-fair.org/fair-principles/).
 
-You can also put in the accession number of the term you'd like to get.  
+1. [General](#General)
+2. [Term Insert](#Term-Insert)
+3. [Relationship-Directed Search](#relationship-directed-search)
+4. [Theorie](#Theorie)
 
+<br>
 
-If you doubleclick onto the empty search field, you can see a list of all available child terms for the parent term in this column's header.  
+# General
 
-![04_FillingCellsWithOntologyTerms_3](https://user-images.githubusercontent.com/47781170/110664267-88e33a00-81c7-11eb-9d49-7c24a9f436b0.png)
+You can find ontology term search fields on the ``Building Blocks`` and on the `Terms` tab in the <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>.
 
-If the term you need is not available in the related ontology or any of the others provided, you can also fill in custom terms. Just type in the full term and click 'Fill selected cells with this term'.  
+**Features:**
+- Access to the SwateDB with a list of established, [external ontologies](https://github.com/nfdi4plants/nfdi4plants_ontology/blob/main/ext_ontologies.include) deemed fit for use in plant science. In addition we feature our very own ontology [nfdi4pso](https://github.com/nfdi4plants/nfdi4plants_ontology/blob/main/nfdi4plants_ontology.obo), which we extend with missing but necessary terms.
+    - External ontologies are taken from the [obofoundry](https://obofoundry.org) and updated regularly.
+    - 👀 You can always ask us to add existing terms/ontologies or even new terms to our database. If you wish to do so, you can fill out an issue [here](https://github.com/nfdi4plants/nfdi4plants_ontology/issues/new/choose).
+- Search through database with autocomplete search on term names.
+- If you already know what you are searching for, you can also type in the term unique identifier (example: `MS:1000031`). 
+    - To trigger this search the input must match the [Swate Regex pattern](http://regexstorm.net/tester?p=%5ba-zA-Z0-9%5d%2b%3f%5b%3a_%5d%5ba-zA-Z0-9%5c-%5d%2b&i=MS%3a1000031%0d%0aMS_1000031%0d%0a) for term accessions.
+- To execute the search query on any search text again after closing the dropdown with the search results <kbd>double click</kbd> into the search field.
+- You can also use the advanced term search for a more refined search approach. Just click on the blue link close to the related search field.
 
-![04_FillingCellsWithOntologyTerms_4](https://user-images.githubusercontent.com/47781170/110664271-897bd080-81c7-11eb-97e8-661000807a73.png)
+<br>
 
-If you missed cells and filled them out manually, click on the 'Update Reference Columns' button to update the term-specific information in the hidden reference columns.  
+# Term Insert
 
-![04_FillingCellsWithOntologyTerms_5](https://user-images.githubusercontent.com/47781170/110664272-897bd080-81c7-11eb-9b75-79ea2382dbce.png)
+<p align="center">
+<img src="images/UserDocs/Swate-TermInsert-Exp.jpg?v01.02.22" height="300">
+</p>
 
-If you unhid the reference columns and want to easily hide them again (as well as do other formatting stuff related to the annotation table), click on 'Autoformat Table'.  
+You can find this function on the `Terms` tab in the <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">navbar</a>. Use this function to insert terms in an [ISA-Tab conform way](https://isa-specs.readthedocs.io/en/latest/isatab.html#ontology-annotations), for example for Swate building blocks.
 
-![04_FillingCellsWithOntologyTerms_6](https://user-images.githubusercontent.com/47781170/110664273-8a146700-81c7-11eb-9138-ab847d4727be.png)
+- Type in the search field to trigger the auto-complete function and find terms. Select the term you want or follow the information under [General](#General) for more information.
+- You can now insert the chosen term anywhere in Excel, not only inside of a Swate [annotation table](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table).
+    - Terms will be added to all selected rows in the format:
 
-If you are unsure about the specific information of the selected column, use the 'Get Building Bock Information' button.  
+        ``| term name | term source ontology | purl.obolibrary.org link for term |``
+        
+        This always done for the next <u>three</u> Excel columns including the selected column.
 
-![04_FillingCellsWithOntologyTerms_7](https://user-images.githubusercontent.com/47781170/110664277-8a146700-81c7-11eb-9b02-5725835ce8e2.png)
+<p align="center">
+<img src="images/UserDocs/Swate-TermInsert2-Exp.jpg?v01.02.22" height="100">
+</p>
+
+- You can also click on the `Copy to Clipboard`-button next to the insert-term-button. This will copy the term information (name, source ontology, purl link) to your clipboard and you can paste it into Excel with <kbd>Ctrl</kbd> + <kbd>V</kbd>. This will enable you to paste the information spread over <u>three</u> rows instead of columns. This works only for a single column.
+
+<br>
+
+# Relationship-Directed Search
+
+<br>
+
+# Theorie

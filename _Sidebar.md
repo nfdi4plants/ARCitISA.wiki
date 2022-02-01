@@ -1,5 +1,5 @@
 * [Home](https://github.com/nfdi4plants/Swate/wiki/Home)
-* [Swate Tutorial](https://github.com/nfdi4plants/Swate/wiki/Tutorials-for-Swate)
+* Feature Documentation
   * [Installing Swate](https://github.com/nfdi4plants/Swate/wiki/docs01-installing-Swate)
   * [Annotation tables](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table)
   * [Building blocks](https://github.com/nfdi4plants/Swate/wiki/Docs03-Building-Blocks)

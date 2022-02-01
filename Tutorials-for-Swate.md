@@ -1,7 +1,0 @@
-1. [Installing Swate](https://github.com/nfdi4plants/Swate/wiki/installing-Swate)
-3. [nnotation tables](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table)
-4. [Templates](https://github.com/nfdi4plants/Swate/wiki/Docs05-Templates)
-5. [Building Blocks](https://github.com/nfdi4plants/Swate/wiki/Docs03-Building-Blocks)
-6. [Ontology Term Search](https://github.com/nfdi4plants/Swate/wiki/Docs04-Ontology-Term-Search)
-7. [Using the File Picker](https://github.com/nfdi4plants/Swate/wiki/Using-the-File-Picker)
-8. [Adding a Checklist to your table](https://github.com/nfdi4plants/Swate/wiki/Adding-a-Checklist-to-your-table)
