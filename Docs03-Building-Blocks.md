@@ -3,6 +3,8 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 1. [Usage](#Usage)
     1. [Adding a Building Block](#adding-a-building-block)
     2. [Adding/Changing Unit of existing Building Block](#addingchanging-unit-of-existing-building-block)
+        1. [Update Unit Example](#Update-Unit-Example)
+        2. [Add Unit Example](#Add-Unit-Example)
 2. [Building Block Types](#building-block-types)
     1. [Input Building Block/ Source Name](#input-building-blocksource-name)
     2. [Descriptive Building Blocks](#descriptive-building-blocks)
@@ -44,13 +46,119 @@ Building Blocks are necessary to sustain ontology information in an [Annotation 
 
         </p>
         </details>
+    - If you cannot find a fitting term, you can use the `Advanced Term Search` for both searchfield (B) and (D) with the blue links above the `Add building block`-button.
+    - If you still cannot find a fitting term, you can write an issue to request a Term [here](https://github.com/nfdi4plants/nfdi4plants_ontology/issues/new/choose) **OR** use free text input.
 5. Click 'Add building block' to insert the building block in an existing [`Annotation Table`](https://github.com/nfdi4plants/Swate/wiki/docs02-Annotation-Table). To the right of any currently selected column of the table. 
-    - 👀 Swate will automatically skip any, by default, hidden columns.
-6. Any input or output building block will only add a <u>single</u> column, any descriptive building block will add <u>three</u> columns or <u>four</u> column if it is created with a unit.
+    - 👀 Swate will automatically skip any columns, hidden by default.
+6. Any input or output building block will only add a <u>single</u> column, any descriptive building block will add <u>three</u> columns or <u>four</u> column if it is created with a unit. Only the main column column will be visible by default, all other reference columns will be hidden.
+    - 👀 You can hold <kbd>Ctrl</kbd> and click the `Autoformat Table` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a> to adjust column widths and unhide all hidden columns.   
 
 <br>
 
 ## Adding/Changing Unit of existing Building Block
+
+<p align="center">
+<img src="images/UserDocs/Swate-UpdateUnit-Exp.jpg?v01.02.22" height="200">
+</p>
+
+3. Choose the building block for which you want to change the unit.
+4. Select any number of rows of that building block's main column.
+5. Use the searchfield to search for the wanted unit and click on the unit in the dropdown to select it.
+6. Click `Update unit for cells` to update the unit **only** for the selected rows.
+7. Update your tables unit references by clicking the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>. 
+
+### Update Unit Example
+
+1. Start by creating a building block ``vegetative growth time (TO:0000369)`` with the unit `hour (UO:0000032)`.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Parameter [vegetative growth   time] 	| Unit 	| Term Source REF (TO:0000369) 	| Term Accession Number (TO:0000369) 	|
+        |--------------------------------------	|------	|------------------------------	|------------------------------------	|
+        |                                      	|      	|                              	|                                    	|
+
+
+        </p>
+        </details>
+    - 👀 You can hold <kbd>Ctrl</kbd> and click the `Autoformat Table` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a> to adjust column widths and unhide all hidden columns.  
+2. Create more rows for the table and fill the main column (`Parameter [vegetative growth time]`) with some data.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Parameter [vegetative growth   time] 	| Unit 	| Term Source REF (TO:0000369) 	| Term Accession Number (TO:0000369) 	|
+        |--------------------------------------	|------	|------------------------------	|------------------------------------	|
+        | 10,00 hour                           	|      	|                              	|                                    	|
+        | 10,00   hour                         	|      	|                              	|                                    	|
+        | 10,00 hour                           	|      	|                              	|                                    	|
+        | 10,00   hour                         	|      	|                              	|                                    	|
+        | 10,00 hour                           	|      	|                              	|                                    	|
+        | 10,00   hour                         	|      	|                              	|                                    	|
+        | 10,00 hour                           	|      	|                              	|                                    	|
+        | 10,00   hour                         	|      	|                              	|                                    	|
+
+        </p>
+        </details>
+    - When typing numbers into these cells, Excel will add the unit to the number values.
+    - 👀 The unit information for the main column cells can be seen in Excel. Select main column cells → `Home` → `Number` → small expand symbol on the bottom right ([image](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22)).
+3. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Parameter [vegetative growth   time] 	| Unit 	| Term Source REF (TO:0000369) 	| Term Accession Number (TO:0000369)        	|
+        |--------------------------------------	|------	|------------------------------	|-------------------------------------------	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   hour                         	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   hour                         	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   hour                         	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   hour                         	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+
+        </p>
+        </details>
+4. Select some or all rows of the main column `Parameter [vegetative growth time]` to mark them for the upcoming unit update. In this case i will select all but the first row.
+5. Search for a new unit, in this case `day (UO:0000033)`, select it and click `Update unit for cells`.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Parameter [vegetative growth   time] 	| Unit 	| Term Source REF (TO:0000369) 	| Term Accession Number (TO:0000369)        	|
+        |--------------------------------------	|------	|------------------------------	|-------------------------------------------	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   day                          	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 day                            	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   day                          	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 day                            	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   day                          	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00 day                            	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   day                          	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+
+        </p>
+        </details>
+    - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
+6. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
+    - <details><summary>Expanded Table</summary>
+        <p>
+
+        | Parameter [vegetative growth   time] 	| Unit 	| Term Source REF (TO:0000369) 	| Term Accession Number (TO:0000369)        	|
+        |--------------------------------------	|------	|------------------------------	|-------------------------------------------	|
+        | 10,00 hour                           	| hour 	| UO                           	| http://purl.obolibrary.org/obo/UO_0000032 	|
+        | 10,00   day                          	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00 day                            	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00   day                          	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00 day                            	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00   day                          	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00 day                            	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+        | 10,00   day                          	| day  	| UO                           	| http://purl.obolibrary.org/obo/UO_0000033 	|
+
+        </p>
+        </details>
+    - 👀 Swate bases it's unit reference only on the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22) of the related cells. You can change this by hand in the following format: `0,00 "unit term name"`. 
+    - Thats it! 🎉 The units in this abstract example are updated!
+
+### Add Unit Example
+
+
 
 <br>
 
