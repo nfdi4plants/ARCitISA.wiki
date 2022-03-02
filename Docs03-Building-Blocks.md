@@ -175,6 +175,7 @@ This workflow is especially important when working with [templates](https://gith
 
         </p>
         </details>
+
     - If you already had values in the main column they will be updated automatically.
         - <details><summary>Expanded Table | Before</summary>
             <p>
@@ -201,6 +202,7 @@ This workflow is especially important when working with [templates](https://gith
             </p>
             </details>
     - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
+
 3. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
 <br>
     -   <details><summary>Expanded Table </summary>
@@ -215,6 +217,7 @@ This workflow is especially important when working with [templates](https://gith
 
         </p>
         </details>
+        
     - Done! 🎉
 
 <br>
