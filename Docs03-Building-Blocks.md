@@ -204,8 +204,7 @@ This workflow is especially important when working with [templates](https://gith
     - ⚠️ Notize how this only changed the values in the main column **and** the [number format](/images/UserDocs/Swate-numberFormat-Exp.jpg?v01.02.22).
 
 3. Click the `Update Ontology Terms` <a href="images/UserDocs/Swate-Overlay-Exp.jpg" target="_blank">quick access button</a>, to update the reference columns.
-<br>
-    -   <details><summary>Expanded Table </summary>
+    - <details><summary>Expanded Table </summary>
         <p>
 
         | Characteristics [Plant age] 	| Unit 	| Term Source REF (NFDI4PSO:0000033) 	| Term Accession Number (NFDI4PSO:0000033)  	|
@@ -217,7 +216,7 @@ This workflow is especially important when working with [templates](https://gith
 
         </p>
         </details>
-        
+
     - Done! 🎉
 
 <br>
