@@ -6,7 +6,7 @@ Swate is a FAIR workflow annotation Microsoft Excel add-in.
 
 ## Installation
 
-Follow the [Quickstart](https://github.com/nfdi4plants/Swate/wiki/installing-Swate#quickstart) guide (~2min).
+Follow the [Quickstart](https://github.com/nfdi4plants/Swate/wiki/docs01-installing-Swate#quickstart) guide (~2min).
 
 ## Usage (~10min)
 
