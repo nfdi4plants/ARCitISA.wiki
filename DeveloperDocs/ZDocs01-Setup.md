@@ -65,7 +65,7 @@ You can also use the fake build target for certificate creation and installation
 This will use office-addin-dev-certs to create the necessary certificates, and open the installation dialogue for you:
 
 <p align="center">
-<img src="images/DevDocs/install_certificate_window.jpg?v2022.03.11-2" height="300">
+<img src="images/DevDocs/install_certificate_window.jpg?v2022.03.11" height="300">
 </p>
 
 installing this ca certificate under your **trusted root certification** authorities will enable you to use https via localhost.
