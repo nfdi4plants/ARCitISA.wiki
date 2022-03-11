@@ -10,6 +10,9 @@
 * User Information
     * [Insert Via Protocol.json](https://github.com/nfdi4plants/Swate/wiki/Insert-via-Process.json)
 * Developer Information
-    * [Swate Custom Xml](https://github.com/nfdi4plants/Swate/wiki/Custom-Xml-File)
-    * [Swate Protocol Xml](https://github.com/nfdi4plants/Swate/wiki/Swate-ProtocolGroup-Custom-Xml)
-    * [Swate Validation Xml](https://github.com/nfdi4plants/Swate/wiki/Swate-Validation-Custom-Xml)
+    * [Project Description](https://github.com/nfdi4plants/Swate/wiki/ZDocs00-Description)
+    * [Development Setup](https://github.com/nfdi4plants/Swate/wiki/ZDocs01-Setup)
+    * [Docker Publish](https://github.com/nfdi4plants/Swate/wiki/ZDocs02-Docker-Publish)
+    * [Swate Custom Xml (deprecated)](https://github.com/nfdi4plants/Swate/wiki/Custom-Xml-File)
+    * [Swate Protocol Xml (deprecated)](https://github.com/nfdi4plants/Swate/wiki/Swate-ProtocolGroup-Custom-Xml)
+    * [Swate Validation Xml (deprecated)](https://github.com/nfdi4plants/Swate/wiki/Swate-Validation-Custom-Xml)
