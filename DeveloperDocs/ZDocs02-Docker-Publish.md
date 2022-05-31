@@ -1,7 +1,7 @@
 Start docker then use: 
 
 ```bash 
-dotnet run docker-publish
+.\build.cmd docker-publish
 ```
 
 This will ask you if you have the correct **version** and will ask you to **test the image** before publishing. After testing the image, you can `Ctrl + c` the console and you will be asked if the image works alright and if you want to publish.
@@ -13,7 +13,7 @@ __OR__
 
 1. Create image 
 ```bash
-docker build -t swate .
+docker build -t swate -f build/Dockerfile.publish .
 ```
 
 2. Test image 

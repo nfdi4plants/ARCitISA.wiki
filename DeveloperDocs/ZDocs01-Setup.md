@@ -10,7 +10,7 @@ To setup Swate you need to use the following commandline commands in the Swate r
 
 1. ```dotnet tool restore```
 2. ```dotnet paket restore```
-3. ```dotnet run setup```
+3. ```.\build.cmd setup```
     - This step requires further input from you, see:
         - [certificates-faq](#Certificates)
 
@@ -18,7 +18,7 @@ To setup Swate you need to use the following commandline commands in the Swate r
 
 Use the following fake target to start the application and make sure docker is running 🐳.
 
-`dotnet run officedebug (--excel) (--open)`
+`.\build.cmd officedebug (--excel) (--open)`
 
 This will start the Saturn backend server, the fable client, as well as a Neo4j database from the [docker-compose](https://github.com/nfdi4plants/Swate/blob/developer/.db/docker-compose.yml) file. 
 
@@ -60,7 +60,7 @@ Before you contribute to the project remember to return all placeholders to your
 ## Certificates
 Connections from excel to localhost need to be via https, so you need a certificate and trust it. [office-addin-dev-certs](https://www.npmjs.com/package/office-addin-dev-certs?activeTab=versions) does that for you.
 
-You can also use the fake build target for certificate creation and installation by using `dotnet fake build -t createdevcerts` in the project root (after restoring tools via `dotnet tool restore`).
+You can also use the fake build target for certificate creation and installation by using `.\build.cmd createdevcerts` in the project root (after restoring tools via `dotnet tool restore`).
 
 This will use office-addin-dev-certs to create the necessary certificates, and open the installation dialogue for you:
 
