@@ -1,3 +1,5 @@
+⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/
+
 # Prerequisites
 
  - [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) of at least the version in [the global.json file](global.json).
