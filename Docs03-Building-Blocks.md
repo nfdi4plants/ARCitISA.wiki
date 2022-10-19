@@ -1,3 +1,5 @@
+⚠️ This wiki is depracated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs03-Building-Blocks.html
+
 Building Blocks are necessary to sustain ontology information in an [annotation table](https://github.com/nfdi4plants/Swate/wiki/Docs02-Annotation-Table) and are designed to follow the core idea behind the [ISA-Tab](https://isa-specs.readthedocs.io/en/latest/isatab.html) format, altough simplified. Any Swate annotation table can be converted to ISA-Json.
 
 1. [Usage](#Usage)
