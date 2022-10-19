@@ -1,4 +1,4 @@
-⚠️ This wiki is depracated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs02-Annotation-Table.html
+⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs02-Annotation-Table.html
 
 1. [Usage](#Creating-an-Annotation-Table)
 2. [Definition](#Definition)
