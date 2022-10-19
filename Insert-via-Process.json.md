@@ -1,3 +1,5 @@
+⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs06-ISA-JSON.html
+
 We want to offer a group insert of multiple building blocks at once. To do this we transport the information in the form of a process.json file. Which is specified [here](https://isa-specs.readthedocs.io/en/latest/isajson.html#process-schema-json).
 
 # Changed Specifications
