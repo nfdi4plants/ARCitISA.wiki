@@ -1,3 +1,5 @@
+⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/
+
 Start docker then use: 
 
 ```bash 
