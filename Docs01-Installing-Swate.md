@@ -1,3 +1,5 @@
+⚠️ This wiki is depracated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs01-Installing-Swate.html
+
 # Installing Swate
 
 1. [Quickstart in Browser](#quickstart)
