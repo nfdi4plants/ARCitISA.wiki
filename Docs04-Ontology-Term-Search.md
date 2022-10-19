@@ -1,4 +1,4 @@
-⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs04-Ontology-Term-Search.html
+⚠️ This wiki is deprecated, look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/Docs04-Ontology-Term-Search.html
 
 Altough i will mostly talk about the Ontology term search on this page, it will also feature useful information about term search related to the `Building Blocks` page. Such general applicable information will be listed under [General](#General).
 

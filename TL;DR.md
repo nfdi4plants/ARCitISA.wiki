@@ -1,4 +1,4 @@
-⚠️ This wiki is deprecated, see look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/TL;DR.html
+⚠️ This wiki is deprecated, look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/docs/UserDocs/TL;DR.html
 
 Swate is a FAIR workflow annotation Microsoft Excel add-in. 
 

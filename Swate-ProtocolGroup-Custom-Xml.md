@@ -1,3 +1,5 @@
+⚠️ This wiki is deprecated, look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/
+
 1. [Xml Example](#Swate-ProtocolGroup-Xml-Example)
 2. [Xml Schema (XSD)](#swate-ProtocolGroup-xml-schema-xsd)
 3. [Version History](#Version-History)

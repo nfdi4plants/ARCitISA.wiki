@@ -1,3 +1,5 @@
+⚠️ This wiki is deprecated, look here for the new wiki: https://nfdi4plants.github.io/Swate-docs/
+
 # Base Structure
 
 The customXml file in the .xlsx folder always has the root element `<customXml>`, which CAN contain any number of `<SwateTable>` elements. Each CAN contain ONE `<ProtocolGroup>` and ONE `<TableValidation>`.
